@@ -1,0 +1,5 @@
+config.py
+.vscode/
+__pycache__/
+data/
+test.ipynb
